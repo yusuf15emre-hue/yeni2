@@ -1,0 +1,200 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+publish_mode: editorial_workflow
+collections:
+  - name: "settings"
+    label: "Site Settings"
+    files:
+      - file: "content/site.json"
+        label: "Homepage & Global Settings"
+        name: "site"
+        format: "json"
+        fields:
+          - label: "Global"
+            name: "global"
+            widget: "object"
+            fields:
+              - {label: "Logo Text", name: "logoText", widget: "string"}
+              - {label: "Meta Title", name: "metaTitle", widget: "string"}
+              - {label: "Meta Description", name: "metaDescription", widget: "text"}
+              - {label: "WhatsApp Number", name: "whatsappNumber", widget: "string"}
+              - {label: "WhatsApp Link", name: "whatsappLink", widget: "string"}
+              - {label: "Email", name: "email", widget: "string"}
+              - {label: "Instagram URL", name: "instagramUrl", widget: "string"}
+              - {label: "TikTok URL", name: "tiktokUrl", widget: "string"}
+              - {label: "Footer Tagline", name: "footerTagline", widget: "string"}
+              - {label: "Copyright", name: "copyright", widget: "string"}
+              - {label: "Medical Disclaimer", name: "medicalDisclaimer", widget: "text"}
+          - label: "Theme Colors"
+            name: "theme"
+            widget: "object"
+            fields:
+              - {label: "Background", name: "background", widget: "color"}
+              - {label: "Section Background", name: "sectionBackground", widget: "color"}
+              - {label: "Card Background", name: "cardBackground", widget: "color"}
+              - {label: "Primary Accent", name: "primaryAccent", widget: "color"}
+              - {label: "Secondary Accent", name: "secondaryAccent", widget: "color"}
+              - {label: "Premium Accent", name: "premiumAccent", widget: "color"}
+              - {label: "Text Color", name: "textColor", widget: "color"}
+              - {label: "Muted Text Color", name: "mutedTextColor", widget: "color"}
+              - {label: "Border Color", name: "borderColor", widget: "string"}
+              - {label: "WhatsApp Color", name: "whatsappColor", widget: "color"}
+          - label: "Navigation"
+            name: "navigation"
+            widget: "list"
+            fields:
+              - {label: "Label", name: "label", widget: "string"}
+              - {label: "URL", name: "url", widget: "string"}
+              - {label: "New Tab", name: "newTab", widget: "boolean", default: false}
+              - {label: "Order", name: "order", widget: "number"}
+          - label: "Hero"
+            name: "hero"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Highlighted Word", name: "highlightedWord", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Primary Button Text", name: "primaryButtonText", widget: "string"}
+              - {label: "Primary Button Link", name: "primaryButtonLink", widget: "string"}
+              - {label: "Secondary Button Text", name: "secondaryButtonText", widget: "string"}
+              - {label: "Secondary Button Link", name: "secondaryButtonLink", widget: "string"}
+              - {label: "Hero Image", name: "imageUrl", widget: "image", required: false}
+              - {label: "Hero Image Alt", name: "imageAlt", widget: "string", required: false}
+              - label: "Proof Cards"
+                name: "proofCards"
+                widget: "list"
+                fields:
+                  - {label: "Number", name: "number", widget: "string"}
+                  - {label: "Label", name: "label", widget: "string"}
+          - label: "Trust Bar"
+            name: "trustBar"
+            widget: "list"
+            fields:
+              - {label: "Icon", name: "icon", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Order", name: "order", widget: "number"}
+          - label: "How It Works"
+            name: "howItWorks"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Highlighted Text", name: "highlightedText", widget: "string"}
+              - label: "Steps"
+                name: "steps"
+                widget: "list"
+                fields:
+                  - {label: "Number", name: "number", widget: "string"}
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Description", name: "description", widget: "text"}
+          - label: "Results"
+            name: "results"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Highlighted Text", name: "highlightedText", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Empty Message", name: "emptyMessage", widget: "text"}
+              - label: "Cases"
+                name: "cases"
+                widget: "list"
+                fields:
+                  - {label: "Before Image", name: "beforeImage", widget: "image", required: false}
+                  - {label: "After Image", name: "afterImage", widget: "image", required: false}
+                  - {label: "Timeframe", name: "timeframe", widget: "string"}
+                  - {label: "Procedure", name: "procedure", widget: "string"}
+                  - {label: "Graft Count", name: "graftCount", widget: "string"}
+                  - {label: "Note", name: "note", widget: "text"}
+                  - {label: "Country", name: "country", widget: "string"}
+                  - {label: "Permission", name: "permission", widget: "boolean", default: false}
+                  - {label: "Published", name: "published", widget: "boolean", default: false}
+                  - {label: "Order", name: "order", widget: "number"}
+          - label: "Package"
+            name: "package"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Highlighted Text", name: "highlightedText", widget: "string"}
+              - {label: "Package Name", name: "packageName", widget: "string"}
+              - {label: "Starting Price", name: "startingPrice", widget: "string"}
+              - {label: "Currency", name: "currency", widget: "string"}
+              - {label: "Price Note", name: "priceNote", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "CTA Text", name: "ctaText", widget: "string"}
+              - {label: "CTA Link", name: "ctaLink", widget: "string"}
+              - {label: "Includes", name: "includes", widget: "list", field: {label: "Item", name: "item", widget: "string"}}
+              - label: "Features"
+                name: "features"
+                widget: "list"
+                fields:
+                  - {label: "Icon", name: "icon", widget: "string"}
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Description", name: "description", widget: "text"}
+          - label: "FAQ"
+            name: "faq"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Highlighted Text", name: "highlightedText", widget: "string"}
+              - label: "Items"
+                name: "items"
+                widget: "list"
+                fields:
+                  - {label: "Question", name: "question", widget: "string"}
+                  - {label: "Answer", name: "answer", widget: "text"}
+                  - {label: "Published", name: "published", widget: "boolean", default: true}
+                  - {label: "Order", name: "order", widget: "number"}
+          - label: "Journal"
+            name: "journal"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Highlighted Text", name: "highlightedText", widget: "string"}
+              - label: "Homepage Posts"
+                name: "homepagePosts"
+                widget: "list"
+                fields:
+                  - {label: "Category", name: "category", widget: "string"}
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Excerpt", name: "excerpt", widget: "text"}
+                  - {label: "Cover Image", name: "coverImage", widget: "image", required: false}
+                  - {label: "URL", name: "url", widget: "string"}
+                  - {label: "Read Time", name: "readTime", widget: "string"}
+                  - {label: "Date", name: "date", widget: "datetime", required: false}
+                  - {label: "Featured", name: "featured", widget: "boolean", default: true}
+                  - {label: "Published", name: "published", widget: "boolean", default: true}
+          - label: "Contact"
+            name: "contact"
+            widget: "object"
+            fields:
+              - {label: "Eyebrow", name: "eyebrow", widget: "string"}
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Highlighted Text", name: "highlightedText", widget: "string"}
+              - {label: "Description", name: "description", widget: "text"}
+              - {label: "Checklist Title", name: "checklistTitle", widget: "string"}
+              - {label: "Checklist", name: "checklist", widget: "list", field: {label: "Item", name: "item", widget: "string"}}
+  - name: "posts"
+    label: "Journal Posts"
+    folder: "content/posts"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "SEO Title", name: "seoTitle", widget: "string", required: false}
+      - {label: "SEO Description", name: "seoDescription", widget: "text", required: false}
+      - {label: "Category", name: "category", widget: "string"}
+      - {label: "Cover Image", name: "coverImage", widget: "image", required: false}
+      - {label: "Excerpt", name: "excerpt", widget: "text"}
+      - {label: "Body", name: "body", widget: "markdown"}
+      - {label: "Author", name: "author", widget: "string", default: "Lucera Global"}
+      - {label: "Read Time", name: "readTime", widget: "string", default: "5 min read"}
+      - {label: "Published", name: "published", widget: "boolean", default: true}
+      - {label: "Featured on Homepage", name: "featured", widget: "boolean", default: false}

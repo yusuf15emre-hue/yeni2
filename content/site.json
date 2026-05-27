@@ -1,0 +1,130 @@
+{
+  "global": {
+    "logoText": "LUCERA GLOBAL",
+    "metaTitle": "Lucera Global — Hair Restoration in Istanbul",
+    "metaDescription": "Guided hair transplant planning in Istanbul with clinic coordination, travel support and aftercare guidance.",
+    "whatsappNumber": "+44 0000 000000",
+    "whatsappLink": "https://wa.me/905000000000",
+    "email": "info@luceraglobal.com",
+    "instagramUrl": "https://instagram.com/luceraglobal",
+    "tiktokUrl": "https://tiktok.com/@luceraglobal",
+    "footerTagline": "Hair Restoration · Worldwide to Istanbul",
+    "copyright": "© 2026 Lucera Global",
+    "medicalDisclaimer": "Lucera Global is a medical travel coordination service. Final medical suitability, treatment planning and procedure decisions are made by licensed clinical professionals after assessment."
+  },
+  "theme": {
+    "background": "#071316",
+    "sectionBackground": "#0d1f24",
+    "cardBackground": "#112a30",
+    "primaryAccent": "#22c7a9",
+    "secondaryAccent": "#8eead9",
+    "premiumAccent": "#d9b76f",
+    "textColor": "#ffffff",
+    "mutedTextColor": "#a6bcc0",
+    "borderColor": "rgba(34,199,169,0.18)",
+    "whatsappColor": "#25D366"
+  },
+  "navigation": [
+    {"label":"How It Works","url":"#how-it-works","newTab":false,"order":1},
+    {"label":"Results","url":"#results","newTab":false,"order":2},
+    {"label":"Packages","url":"#package","newTab":false,"order":3},
+    {"label":"FAQ","url":"#faq","newTab":false,"order":4},
+    {"label":"Journal","url":"#journal","newTab":false,"order":5}
+  ],
+  "hero": {
+    "eyebrow": "Doctor-Led Hair Restoration",
+    "title": "Premium Hair Restoration in",
+    "highlightedWord": "Istanbul.",
+    "description": "A guided medical travel experience for patients considering a hair transplant in Turkey. From candidacy review to clinic coordination, transfers, hotel stay and aftercare guidance.",
+    "primaryButtonText": "View Packages",
+    "primaryButtonLink": "#package",
+    "secondaryButtonText": "Start on WhatsApp",
+    "secondaryButtonLink": "https://wa.me/905000000000",
+    "imageUrl": "",
+    "imageAlt": "Lucera Global hair restoration consultation",
+    "proofCards": [
+      {"number":"1:1","label":"Case Review"},
+      {"number":"12M","label":"Aftercare Guidance"},
+      {"number":"TR","label":"Istanbul Coordination"}
+    ]
+  },
+  "trustBar": [
+    {"icon":"🩺","title":"Clinical Assessment","order":1},
+    {"icon":"🚘","title":"Private Transfers","order":2},
+    {"icon":"🏨","title":"Hotel Coordination","order":3},
+    {"icon":"📲","title":"Aftercare Guidance","order":4},
+    {"icon":"🌍","title":"International Patients","order":5}
+  ],
+  "howItWorks": {
+    "eyebrow":"The Process",
+    "title":"Everything handled.",
+    "highlightedText":"From first photos to final follow-up.",
+    "steps":[
+      {"number":"01","title":"Send Your Photos","description":"Send front, side, crown and donor area photos on WhatsApp. We start with whether you are a realistic candidate."},
+      {"number":"02","title":"Receive Your Assessment","description":"You receive a clear recommendation, estimated graft range, technique discussion and realistic expectation of outcome."},
+      {"number":"03","title":"Travel to Istanbul","description":"We coordinate clinic scheduling, airport transfers, hotel stay and the practical details of your trip."},
+      {"number":"04","title":"Procedure & Recovery","description":"The clinical team performs your procedure and gives post-operative instructions before you return home."},
+      {"number":"05","title":"12-Month Follow-Up","description":"You continue receiving guidance through shedding, early growth, density development and final result stages."}
+    ]
+  },
+  "results": {
+    "eyebrow":"Results",
+    "title":"Real outcomes.",
+    "highlightedText":"Only with permission.",
+    "description":"We only publish before/after cases when patient permission is granted. Until then, request relevant examples privately on WhatsApp.",
+    "emptyMessage":"Case photos are shared only when patient permission is granted. Message us on WhatsApp for relevant examples.",
+    "cases":[
+      {"beforeImage":"","afterImage":"","timeframe":"12 Months","procedure":"FUE / DHI planning","graftCount":"Case-dependent","note":"Replace this with a real approved patient case.","country":"UK","permission":false,"published":false,"order":1}
+    ]
+  },
+  "package": {
+    "eyebrow":"Pricing",
+    "title":"One guided plan.",
+    "highlightedText":"Clear package structure.",
+    "packageName":"All-Inclusive Coordination Package",
+    "startingPrice":"2,500",
+    "currency":"£",
+    "priceNote":"starting from · case-dependent",
+    "description":"Your final price depends on your case, graft requirement, clinic selection, hotel dates and travel details. We keep the structure clear before you commit.",
+    "ctaText":"Ask for Assessment",
+    "ctaLink":"https://wa.me/905000000000",
+    "includes":["Hair transplant planning and candidacy review","Clinic coordination in Istanbul","FUE / DHI technique discussion","Airport transfer coordination","Hotel accommodation support","Medication and aftercare kit guidance","English-speaking coordination","12-month post-operative guidance"],
+    "features":[
+      {"icon":"🧭","title":"Guided Process","description":"Clear steps from photo review to travel and aftercare."},
+      {"icon":"🏥","title":"Clinic Matching","description":"We help match your case with suitable clinical teams."},
+      {"icon":"🏨","title":"Travel Support","description":"Hotel and transfer coordination for a smoother trip."},
+      {"icon":"📅","title":"Long-Term Follow-Up","description":"Support through the full 12-month growth timeline."}
+    ]
+  },
+  "faq": {
+    "eyebrow":"Common Questions",
+    "title":"What patients ask",
+    "highlightedText":"before booking.",
+    "items":[
+      {"question":"Am I a good candidate for a hair transplant?","answer":"It depends on your donor area, hair loss pattern, age, expectations and medical background. Send photos on WhatsApp for an initial review.","published":true,"order":1},
+      {"question":"How many grafts will I need?","answer":"There is no honest answer without photos. Hairline-only cases can need far fewer grafts than crown and mid-scalp cases.","published":true,"order":2},
+      {"question":"What photos should I send for assessment?","answer":"Send front hairline, left side, right side, crown/top and donor area/back photos in good lighting. Also include your age and country.","published":true,"order":3},
+      {"question":"Is FUE or DHI better for me?","answer":"Neither is automatically better. The right method depends on your donor area, recipient area, hairline plan, graft count and clinical recommendation.","published":true,"order":4},
+      {"question":"How long do I need to stay in Istanbul?","answer":"Most patients plan a short stay of a few nights, but the exact timeline depends on clinic scheduling, travel route and post-operative checks.","published":true,"order":5},
+      {"question":"When will I see the final result?","answer":"Shedding often happens in the first month. Early growth usually starts around months 3–4. Final cosmetic results are usually judged around 12–18 months.","published":true,"order":6}
+    ]
+  },
+  "journal": {
+    "eyebrow":"Journal",
+    "title":"Educate before you",
+    "highlightedText":"decide.",
+    "homepagePosts":[
+      {"category":"Planning","title":"How many grafts do you actually need?","excerpt":"Why graft counts vary and why honest planning starts with donor area limits.","coverImage":"","url":"/blog/how-many-grafts-do-i-need","readTime":"5 min read","date":"2026-05-27","featured":true,"published":true},
+      {"category":"Techniques","title":"FUE vs DHI: what really matters?","excerpt":"The technique is only one part of the result. Hairline design, donor management and team quality matter more.","coverImage":"","url":"/blog/fue-vs-dhi","readTime":"6 min read","date":"2026-05-27","featured":true,"published":true},
+      {"category":"Travel","title":"Your Istanbul hair transplant timeline","excerpt":"What usually happens before travel, on procedure day, after surgery and during the 12-month growth process.","coverImage":"","url":"/blog/istanbul-hair-transplant-timeline","readTime":"7 min read","date":"2026-05-27","featured":true,"published":true}
+    ]
+  },
+  "contact": {
+    "eyebrow":"Get in Touch",
+    "title":"Free first assessment.",
+    "highlightedText":"Direct on WhatsApp.",
+    "description":"No form. No waiting list. Send your photos and basic details directly on WhatsApp for the fastest response.",
+    "checklistTitle":"What to send on WhatsApp",
+    "checklist":["Front hairline photo","Left side photo","Right side photo","Crown / top photo","Donor area / back photo","Age and country","Previous transplant: yes or no"]
+  }
+}
